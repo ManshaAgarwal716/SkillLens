@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #0a0a0a;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Glass panel */
+.panel {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.05);
+}
+
+/* Graph */
+#graph {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* Skill nodes */
+.node {
+  padding: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.locked {
+  background: #222;
+  color: #777;
+}
+
+.unlocked {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 20px #00ffcc;
+}
