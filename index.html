@@ -2,24 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>LevelUp OS</title>
+  <title>Skill</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <div class="container">
-    <h1 class="title">LevelUp OS</h1>
+<div class="app">
 
-    <!-- Skill Graph -->
-    <div id="graph"></div>
-
-    <!-- AI Suggestion -->
-    <div class="panel">
-      <button id="suggestBtn">Get Next Skill (AI)</button>
-      <p id="aiResult"></p>
-    </div>
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>⚡ LevelUp</h2>
+    <div id="skills"></div>
   </div>
 
-  <script src="app.js"></script>
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="card">⭐ Level <span id="level">1</span></div>
+      <div class="card">⚡ XP <span id="xp">0</span></div>
+      <div class="card">🔥 Streak <span id="streak">0</span></div>
+    </div>
+
+    <!-- XP BAR -->
+    <div class="xp-bar">
+      <div id="xpFill"></div>
+    </div>
+
+    <!-- CHALLENGE -->
+    <div class="panel">
+      <h3>🎯 Challenge</h3>
+      <p id="challenge">Select a skill</p>
+      <button id="completeBtn">Complete</button>
+    </div>
+
+    <!-- API PANEL -->
+    <div class="panel">
+      <h3>🌐 Live Features</h3>
+      <button onclick="fetchGithub()">💻 GitHub XP</button>
+      <button onclick="getQuote()">💡 Motivation</button>
+      <p id="apiOutput"></p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
 </body>
 </html>

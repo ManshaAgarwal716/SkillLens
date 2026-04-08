@@ -1,52 +1,103 @@
 body {
   margin: 0;
-  font-family: sans-serif;
-  background: #0a0a0a;
+  font-family: 'Inter', sans-serif;
+  background: #0f172a;
   color: white;
 }
 
-.container {
-  text-align: center;
-  padding: 20px;
+/* LAYOUT */
+.app {
+  display: flex;
+  height: 100vh;
 }
 
-.title {
-  font-size: 2.5rem;
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #020617;
+  padding: 20px;
+  border-right: 1px solid #1e293b;
+}
+
+.sidebar h2 {
   margin-bottom: 20px;
 }
 
-/* Glass panel */
-.panel {
-  margin-top: 20px;
-  padding: 15px;
-  border-radius: 15px;
-  backdrop-filter: blur(10px);
-  background: rgba(255,255,255,0.05);
-}
-
-/* Graph */
-#graph {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  margin-top: 40px;
-}
-
-/* Skill nodes */
-.node {
-  padding: 20px;
-  border-radius: 50%;
+.skill {
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
   cursor: pointer;
   transition: 0.3s;
 }
 
-.locked {
-  background: #222;
-  color: #777;
+.skill.locked {
+  background: #1e293b;
+  color: gray;
 }
 
-.unlocked {
-  background: #00ffcc;
+.skill.unlocked {
+  background: #22c55e;
   color: black;
-  box-shadow: 0 0 20px #00ffcc;
+}
+
+.skill:hover {
+  transform: translateX(5px);
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  min-width: 120px;
+}
+
+/* XP BAR */
+.xp-bar {
+  height: 10px;
+  background: #1e293b;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+#xpFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #22c55e, #3b82f6);
+  transition: width 0.4s ease;
+}
+
+/* PANELS */
+.panel {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #2563eb;
 }
